@@ -25,6 +25,17 @@ javac src/*.java
 java -cp src Main
 ```
 
+## Teste manual
+
+Sem dependências externas, compile e rode as verificações da classe `Aluno`:
+
+```bash
+javac -d out src/Aluno.java tests/AlunoTest.java
+java -cp out AlunoTest
+```
+
+O teste cobre cálculo de média, aprovação/reprovação e rejeição de nota fora do intervalo de 0 a 10.
+
 ## Autor
 
 Jayme Santos — estudante de Gestão em TI, praticando Java e orientação a objetos.
